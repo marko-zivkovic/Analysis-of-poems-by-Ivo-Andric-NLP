@@ -1,0 +1,118 @@
+[
+    [
+       
+        "Ovde nisu bile tako strašne poplave kao što u novinama piše.",
+        {
+            "entities":[
+                [
+                  28,
+                  35,
+                  "Dogadjaj"
+                ]
+            ]
+        }
+    ],
+    [
+        "Ovde su poplave bije jako tske i naporne.",
+        {
+            "entities":[
+                [
+                   8,
+                   15,
+                   "Dogadjaj"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Ovde su poplave jake kao poplave u ono vreme.",
+        {
+            "entities":[
+                [
+                   8,
+                   15,
+                   "Dogadjaj"
+                ],
+                [
+                    25,
+                    32,
+                    "Dogadjaj"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Poplave su jake kao poplave u ono vreme.",
+        {
+            "entities":[
+                [
+                   0,
+                   7,
+                   "Dogadjaj"
+                ],
+                [
+                    20,
+                    27,
+                    "Dogadjaj"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Ove poplave nisu bije jake kako su rekli.",
+        {
+            "entities":[
+                [
+                   4,
+                   11,
+                   "Dogadjaj"
+                ]
+                
+            ]
+        }
+
+    ],
+    [
+        "Ove poplave su bile jake kako su rekli.",
+        {
+            "entities":[
+                [
+                   4,
+                   11,
+                   "Dogadjaj"
+                ]
+                
+            ]
+        }
+
+    ], [
+       
+        "Ovde nisu bile tako strašne poplave kao što rekli.",
+        {
+            "entities":[
+                [
+                  28,
+                  35,
+                  "Dogadjaj"
+                ]
+            ]
+        }
+    ],
+    [
+        "Ovde su poplave bije jake i naporne.",
+        {
+            "entities":[
+                [
+                   8,
+                   15,
+                   "Dogadjaj"
+                ]
+            ]
+        }
+
+    ]
+    
+]

@@ -1,0 +1,119 @@
+[
+    [
+        "Javljeno mi je o odlasku našeg dragog Milutina.",
+        {
+            "entities":[
+                [
+                   38,
+                   46,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Javljena nam je smrt našeg dragog Milutina.",
+        {
+            "entities":[
+                [
+                   34,
+                   42,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Javljeno nam je o smrti našeg dragog Milutina.",
+        {
+            "entities":[
+                [
+                   37,
+                   45,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Čuli smo o odlasku našeg dragog Milutina.",
+        {
+            "entities":[
+                [
+                   32,
+                   40,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Sećamo se svi našeg dragog Milutina.",
+        {
+            "entities":[
+                [
+                   27,
+                   35,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Dragog Milutina se seca Ivo Andric.",
+        {
+            "entities":[
+                [
+                   7,
+                   15,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Ivo se seca svog brata Milutina.",
+        {
+            "entities":[
+                [
+                   23,
+                   31,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ],[
+        "Javljeno mi je o odlasku vašeg dragog Milutina.",
+        {
+            "entities":[
+                [
+                   38,
+                   46,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ],
+    [
+        "Javljeno nam je o smrti vašeg dragog Milutina.",
+        {
+            "entities":[
+                [
+                   36,
+                   44,
+                   "Brat_Ive_Andrica"
+                ]
+            ]
+        }
+
+    ]
+    
+]

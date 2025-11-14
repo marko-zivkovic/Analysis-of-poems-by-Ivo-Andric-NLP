@@ -1,0 +1,7 @@
+[36, 44]    Javljeno nam je o smrti vašeg dragog Milutina.
+[37, 45]    Javljeno nam je o smrti našeg dragog Milutina.
+[27, 35]    Sećamo se svi našeg dragog Milutina.
+[38, 46]    Javljeno mi je o odlasku vašeg dragog Milutina.
+[34, 42]    Javljena nam je smrt našeg dragog Milutina.
+[32, 40]    Čuli smo o odlasku našeg dragog Milutina.
+[38, 46]    Javljeno mi je o odlasku našeg dragog Milutina.
